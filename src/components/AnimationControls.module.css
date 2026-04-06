@@ -1,0 +1,83 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.playBtn {
+  padding: 0.75rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  letter-spacing: 0.5px;
+}
+
+.playing {
+  background: linear-gradient(135deg, #FF6B9D, #C44569);
+  color: white;
+  box-shadow: 0 4px 20px rgba(255, 107, 157, 0.5);
+}
+
+.paused {
+  background: linear-gradient(135deg, #6C63FF, #4CAF50);
+  color: white;
+  box-shadow: 0 4px 20px rgba(108, 99, 255, 0.5);
+}
+
+.playBtn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 107, 157, 0.6);
+}
+
+.playBtn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.danceStyleGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.styleBtn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+}
+
+.styleBtn:hover:not(:disabled) {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+.styleBtn.active {
+  border-color: #FFD700;
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.15);
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.3);
+}
+
+.styleBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .playBtn { padding: 0.65rem 2rem; font-size: 1rem; }
+  .styleBtn { padding: 0.4rem 0.8rem; font-size: 0.8rem; }
+}

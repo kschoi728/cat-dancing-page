@@ -1,0 +1,70 @@
+@import '../styles/animations.css';
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+.catWrapper {
+  position: relative;
+  z-index: 2;
+  will-change: transform;
+  cursor: pointer;
+}
+
+.cat {
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.4));
+}
+
+/* Dance styles */
+.bounce {
+  animation: bounce 0.8s ease-in-out infinite;
+}
+
+.spin {
+  animation: spin 1.2s linear infinite;
+}
+
+.wave {
+  animation: wave 1s ease-in-out infinite;
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out infinite;
+}
+
+.shadow {
+  width: 100px;
+  height: 20px;
+  background: radial-gradient(ellipse, rgba(0,0,0,0.5) 0%, transparent 70%);
+  border-radius: 50%;
+  margin-top: -10px;
+  animation: shadowPulse 0.8s ease-in-out infinite;
+}
+
+.musicNotes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.note {
+  position: absolute;
+  font-size: 1.5rem;
+  animation: noteFloat 2s ease-out infinite;
+  color: #FFD700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+.note1 { left: 10%; top: 60%; animation-delay: 0s; }
+.note2 { left: 75%; top: 50%; animation-delay: 0.5s; }
+.note3 { left: 20%; top: 40%; animation-delay: 1s; }
+.note4 { left: 65%; top: 65%; animation-delay: 1.5s; }
